@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Index &mdash; Model Optimizer 0.0.1.dev1+gabdf19194</title>
+  <title>Index &mdash; Model Optimizer 0.0.1.dev1+ga23cf4a80</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
       <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
@@ -1124,6 +1124,8 @@
 </li>
       <li><a href="reference/generated/modelopt.torch.export.postprocess.html#modelopt.torch.export.postprocess.check_weight_shape_valid">check_weight_shape_valid() (in module modelopt.torch.export.postprocess)</a>
 </li>
+      <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.LayerwiseConfig.checkpoint_dir">checkpoint_dir (LayerwiseConfig attribute)</a>
+</li>
       <li><a href="reference/generated/modelopt.onnx.quantization.autotune.html#modelopt.onnx.quantization.autotune.InsertionScheme.child_region_inputs">child_region_inputs (InsertionScheme attribute)</a>
 </li>
       <li><a href="reference/generated/modelopt.onnx.quantization.autotune.html#modelopt.onnx.quantization.autotune.ChildRegionInputInsertionPoint">ChildRegionInputInsertionPoint (class in modelopt.onnx.quantization.autotune)</a>
@@ -2016,9 +2018,11 @@
 </li>
       <li><a href="reference/generated/modelopt.torch.puzzletron.utils.misc.html#modelopt.torch.puzzletron.utils.misc.EmptyInitOnDevice">EmptyInitOnDevice (class in modelopt.torch.puzzletron.utils.misc)</a>
 </li>
-      <li><a href="reference/generated/modelopt.torch.peft.config.html#modelopt.torch.peft.config.PEFTAttributeConfig.enable">enable (PEFTAttributeConfig attribute)</a>
+      <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.LayerwiseConfig.enable">enable (LayerwiseConfig attribute)</a>
 
       <ul>
+        <li><a href="reference/generated/modelopt.torch.peft.config.html#modelopt.torch.peft.config.PEFTAttributeConfig.enable">(PEFTAttributeConfig attribute)</a>
+</li>
         <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.QuantizerAttributeConfig.enable">(QuantizerAttributeConfig attribute)</a>
 </li>
         <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.QuantizerCfgEntry.enable">(QuantizerCfgEntry attribute)</a>
@@ -2084,10 +2088,10 @@
 </li>
       <li><a href="reference/generated/modelopt.torch.puzzletron.subblock_stats.calc_subblock_params_and_memory.html#modelopt.torch.puzzletron.subblock_stats.calc_subblock_params_and_memory.estimate_num_active_experts">estimate_num_active_experts() (in module modelopt.torch.puzzletron.subblock_stats.calc_subblock_params_and_memory)</a>
 </li>
-      <li><a href="reference/generated/modelopt.torch.quantization.algorithms.html#modelopt.torch.quantization.algorithms.estimate_quant_compression">estimate_quant_compression() (in module modelopt.torch.quantization.algorithms)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="reference/generated/modelopt.torch.quantization.algorithms.html#modelopt.torch.quantization.algorithms.estimate_quant_compression">estimate_quant_compression() (in module modelopt.torch.quantization.algorithms)</a>
+</li>
       <li><a href="reference/generated/modelopt.torch.quantization.algorithms.html#modelopt.torch.quantization.algorithms.AutoQuantizeGradientSearcher.estimate_sensitivity_scores">estimate_sensitivity_scores() (AutoQuantizeGradientSearcher method)</a>
 
       <ul>
@@ -2914,6 +2918,8 @@
         <li><a href="reference/generated/modelopt.torch.prune.importance_hooks.expert_removal_hooks.html#modelopt.torch.prune.importance_hooks.expert_removal_hooks.RankedChoiceVotingHook.get_progress_info">(RankedChoiceVotingHook method)</a>
 </li>
       </ul></li>
+      <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.LayerwiseConfig.get_qdq_activations_from_prev_layer">get_qdq_activations_from_prev_layer (LayerwiseConfig attribute)</a>
+</li>
       <li><a href="reference/generated/modelopt.onnx.utils.html#modelopt.onnx.utils.get_qdq_precisions">get_qdq_precisions() (in module modelopt.onnx.utils)</a>
 </li>
       <li><a href="reference/generated/modelopt.torch.export.diffusers_utils.html#modelopt.torch.export.diffusers_utils.get_qkv_group_key">get_qkv_group_key() (in module modelopt.torch.export.diffusers_utils)</a>
@@ -3815,8 +3821,6 @@
       <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.QuantizeAlgorithmConfig.layerwise">layerwise (QuantizeAlgorithmConfig attribute)</a>
 </li>
       <li><a href="reference/generated/modelopt.torch.quantization.model_calib.html#modelopt.torch.quantization.model_calib.layerwise_calibrate">layerwise_calibrate() (in module modelopt.torch.quantization.model_calib)</a>
-</li>
-      <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.QuantizeAlgorithmConfig.layerwise_checkpoint_dir">layerwise_checkpoint_dir (QuantizeAlgorithmConfig attribute)</a>
 </li>
       <li><a href="reference/generated/modelopt.torch.distill.layerwise_distillation_model.html#modelopt.torch.distill.layerwise_distillation_model.LayerwiseDistillationModel">LayerwiseDistillationModel (class in modelopt.torch.distill.layerwise_distillation_model)</a>
 </li>
@@ -9194,6 +9198,8 @@
 </li>
       </ul></li>
       <li><a href="reference/generated/modelopt.torch.puzzletron.tools.checkpoint_utils_hf.html#modelopt.torch.puzzletron.tools.checkpoint_utils_hf.save_checkpoint_from_shards">save_checkpoint_from_shards() (in module modelopt.torch.puzzletron.tools.checkpoint_utils_hf)</a>
+</li>
+      <li><a href="reference/generated/modelopt.torch.quantization.config.html#modelopt.torch.quantization.config.LayerwiseConfig.save_every">save_every (LayerwiseConfig attribute)</a>
 </li>
       <li><a href="reference/generated/modelopt.torch.export.moe_utils.html#modelopt.torch.export.moe_utils.save_expert_token_count_table">save_expert_token_count_table() (in module modelopt.torch.export.moe_utils)</a>
 </li>

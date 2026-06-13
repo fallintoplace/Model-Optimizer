@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>model_calib &mdash; Model Optimizer 0.0.1.dev1+gabdf19194</title>
+  <title>model_calib &mdash; Model Optimizer 0.0.1.dev1+ga23cf4a80</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
       <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
@@ -226,6 +226,10 @@ skip / run / capture strategy so that inter-layer logic in parent modules
 <p>If <code class="docutils literal notranslate"><span class="pre">checkpoint_dir</span></code> is passed (via <code class="docutils literal notranslate"><span class="pre">calib_kwargs</span></code>), per-layer checkpoints
 are saved after each layer completes. On restart, calibration resumes from
 the last completed layer.</p>
+<p><code class="docutils literal notranslate"><span class="pre">get_qdq_activations_from_prev_layer</span></code> (via <code class="docutils literal notranslate"><span class="pre">calib_kwargs</span></code>) controls
+whether the cached inputs handed to layer N+1 come from a forward through
+the just-calibrated layer with quantizers active (True; e.g. GPTQ) or
+temporarily disabled (False; matches non-layerwise max-calib semantics).</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
